@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html>
+<body style="width:220px;font-family:sans-serif;padding:8px">
+  <h3>SENTRA</h3>
+  <p id="status">checking...</p>
+  <script>
+    fetch("http://127.0.0.1:8765/health").then(r=>r.json()).then(d=>{
+      document.getElementById("status").textContent = "Agent: " + d.status;
+    }).catch(()=>{ document.getElementById("status").textContent = "Agent offline"; });
+  </script>
+</body>
+</html>
