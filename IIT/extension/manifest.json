@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "SENTRA Autonomous Bridge",
+  "version": "0.1.0",
+  "description": "Forwards browser security events to the local SENTRA agent and auto-blocks confirmed threats.",
+  "permissions": ["webNavigation", "downloads", "tabs", "declarativeNetRequest"],
+  "host_permissions": ["<all_urls>"],
+  "background": { "service_worker": "background.js" },
+  "action": { "default_popup": "popup.html" }
+}
